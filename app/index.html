@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Hallmate</title>
+  <meta name="description" content="Download Hallmate for iPhone or Android.">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    // The QR code on the room cards points here: one address for every
+    // phone, sent on to the right store. Anything else (a laptop, an unknown
+    // browser) stays on this page and picks a button.
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/i.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (ios) {
+        location.replace('https://apps.apple.com/app/id6825335073');
+      } else if (/Android/i.test(ua)) {
+        location.replace('https://play.google.com/store/apps/details?id=nl.hallmate.app');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../"><img src="../logo.png" alt="">Hallmate</a>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="../logo.png" alt="Hallmate logo">
+      <h1>Get Hallmate</h1>
+      <p>Install the app, then sign up with any email and the code on your card.</p>
+      <p>
+        <a class="soon" href="https://apps.apple.com/app/id6825335073">App Store (iPhone)</a>
+        &nbsp;
+        <a class="soon" href="https://play.google.com/store/apps/details?id=nl.hallmate.app">Google Play (Android)</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <a href="../privacy.html">Privacy policy</a>
+    <span>© 2026 Hallmate</span>
+  </footer>
+</body>
+</html>
